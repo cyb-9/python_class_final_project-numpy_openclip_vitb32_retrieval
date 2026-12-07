@@ -1,0 +1,43 @@
+Loading the NumPy OpenCLIP model and ten image-text pairs...
+
+==============================================================================
+Complete 10 x 10 Bidirectional Retrieval
+==============================================================================
+T2I query 01: target rank= 1, target score=0.7769, margin=0.1166, top1=CORRECT
+T2I query 02: target rank= 1, target score=0.7938, margin=0.1868, top1=CORRECT
+T2I query 03: target rank= 1, target score=0.7799, margin=0.1966, top1=CORRECT
+T2I query 04: target rank= 1, target score=0.7432, margin=0.1062, top1=CORRECT
+T2I query 05: target rank= 1, target score=0.7797, margin=0.2033, top1=CORRECT
+T2I query 06: target rank= 1, target score=0.7936, margin=0.2085, top1=CORRECT
+T2I query 07: target rank= 1, target score=0.7899, margin=0.2213, top1=CORRECT
+T2I query 08: target rank= 1, target score=0.8119, margin=0.1881, top1=CORRECT
+T2I query 09: target rank= 1, target score=0.7778, margin=0.0989, top1=CORRECT
+T2I query 10: target rank= 1, target score=0.7751, margin=0.0991, top1=CORRECT
+I2T query 01: target rank= 1, target score=0.7769, margin=0.1009, top1=CORRECT
+I2T query 02: target rank= 1, target score=0.7938, margin=0.2168, top1=CORRECT
+I2T query 03: target rank= 1, target score=0.7799, margin=0.1612, top1=CORRECT
+I2T query 04: target rank= 1, target score=0.7432, margin=0.1413, top1=CORRECT
+I2T query 05: target rank= 1, target score=0.7797, margin=0.1559, top1=CORRECT
+I2T query 06: target rank= 1, target score=0.7936, margin=0.2384, top1=CORRECT
+I2T query 07: target rank= 1, target score=0.7899, margin=0.1829, top1=CORRECT
+I2T query 08: target rank= 1, target score=0.8119, margin=0.2252, top1=CORRECT
+I2T query 09: target rank= 1, target score=0.7778, margin=0.1539, top1=CORRECT
+I2T query 10: target rank= 1, target score=0.7751, margin=0.0962, top1=CORRECT
+
+Text-to-Image metrics
+---------------------
+Recall@1:   100.00%
+Recall@3:   100.00%
+Recall@5:   100.00%
+Mean rank:  1.00
+Median rank:1.00
+
+Image-to-Text metrics
+---------------------
+Recall@1:   100.00%
+Recall@3:   100.00%
+Recall@5:   100.00%
+Mean rank:  1.00
+Median rank:1.00
+
+Results saved to: C:\Users\15135\Desktop\Python_\Python_Final_project\Python_Final_Project\experiment_results\full_retrieval

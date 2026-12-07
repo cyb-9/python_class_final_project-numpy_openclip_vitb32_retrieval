@@ -1,0 +1,83 @@
+Loading the NumPy OpenCLIP model and ten candidate images...
+
+==============================================================================
+Text Rewrite Robustness Experiment
+==============================================================================
+
+[ORIGINAL]
+Recall@1: 100.00%
+Recall@3: 100.00%
+Recall@5: 100.00%
+Mean rank: 1.00
+Median rank: 1.00
+Mean target score: 0.7822
+Mean Top-1/Top-2 margin: 0.1625
+  query 01: rank= 1, target score=0.7769, top1=CORRECT | Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett. For Naomi Watts, Art Is Like a Tattoo. She Explains How.
+  query 02: rank= 1, target score=0.7938, top1=CORRECT | At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas. Celebrating America, Scoop by Frosty Scoop
+  query 03: rank= 1, target score=0.7799, top1=CORRECT | Mary Todd Lincoln, around 1863. Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?
+  query 04: rank= 1, target score=0.7432, top1=CORRECT | Hatch, a modern maternity shop on Bleecker Street. Millennial Moms-to-Be Don't Hide the Bump
+  query 05: rank= 1, target score=0.7797, top1=CORRECT | Migratory dunlins flying over a field flooded as part of the Nature Conservancy’s BirdReturns program. Using the Airbnb Model to Protect the Environment
+  query 06: rank= 1, target score=0.7936, top1=CORRECT | Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017. The Athletic Lays Off 8 Percent of Staff
+  query 07: rank= 1, target score=0.7899, top1=CORRECT | According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million. Weekend Auto Calendar: Pebble, Pebble Everywhere
+  query 08: rank= 1, target score=0.8119, top1=CORRECT | A panda relaxing at the Chengdu Research Base of Giant Panda Breeding. In Chengdu, Finding Peace in Parks and Heat in Cuisine
+  query 09: rank= 1, target score=0.7778, top1=CORRECT | "Archers Shooting at a Herm" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art. Met Museum Plans Michelangelo Exhibition
+  query 10: rank= 1, target score=0.7751, top1=CORRECT | A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh. Preserving the Past for Museum Visitors of the Future
+
+[SHORT]
+Recall@1: 100.00%
+Recall@3: 100.00%
+Recall@5: 100.00%
+Mean rank: 1.00
+Median rank: 1.00
+Mean target score: 0.7100
+Mean Top-1/Top-2 margin: 0.1324
+  query 01: rank= 1, target score=0.6865, top1=CORRECT | a woman displaying artwork at home
+  query 02: rank= 1, target score=0.7180, top1=CORRECT | colorful ice cream dessert
+  query 03: rank= 1, target score=0.7643, top1=CORRECT | an old portrait of Mary Todd Lincoln
+  query 04: rank= 1, target score=0.6298, top1=CORRECT | a modern maternity clothing shop
+  query 05: rank= 1, target score=0.7025, top1=CORRECT | birds flying over a flooded field
+  query 06: rank= 1, target score=0.6726, top1=CORRECT | two businessmen posing in an office
+  query 07: rank= 1, target score=0.6656, top1=CORRECT | a vintage automobile at an auction
+  query 08: rank= 1, target score=0.7604, top1=CORRECT | a panda relaxing
+  query 09: rank= 1, target score=0.7579, top1=CORRECT | a Michelangelo drawing of archers
+  query 10: rank= 1, target score=0.7427, top1=CORRECT | an art conservator working in a museum
+
+[SYNONYM]
+Recall@1: 100.00%
+Recall@3: 100.00%
+Recall@5: 100.00%
+Mean rank: 1.00
+Median rank: 1.00
+Mean target score: 0.7294
+Mean Top-1/Top-2 margin: 0.1308
+  query 01: rank= 1, target score=0.6958, top1=CORRECT | a female celebrity standing beside her art collection
+  query 02: rank= 1, target score=0.7411, top1=CORRECT | several scoops of Caribbean-style frozen dessert
+  query 03: rank= 1, target score=0.7699, top1=CORRECT | a historic photograph of Mary Todd Lincoln
+  query 04: rank= 1, target score=0.6626, top1=CORRECT | a contemporary store selling maternity fashion
+  query 05: rank= 1, target score=0.7536, top1=CORRECT | a flock of migratory birds above a wet field
+  query 06: rank= 1, target score=0.6635, top1=CORRECT | two company founders posing for a business portrait
+  query 07: rank= 1, target score=0.7323, top1=CORRECT | a classic 1948 car prepared for sale
+  query 08: rank= 1, target score=0.7764, top1=CORRECT | a giant panda resting peacefully
+  query 09: rank= 1, target score=0.7817, top1=CORRECT | a Renaissance artwork created by Michelangelo
+  query 10: rank= 1, target score=0.7170, top1=CORRECT | a museum specialist preserving a painting
+
+[SENTENCE]
+Recall@1: 100.00%
+Recall@3: 100.00%
+Recall@5: 100.00%
+Mean rank: 1.00
+Median rank: 1.00
+Mean target score: 0.7252
+Mean Top-1/Top-2 margin: 0.1141
+  query 01: rank= 1, target score=0.6795, top1=CORRECT | artworks are displayed inside a woman's home
+  query 02: rank= 1, target score=0.7531, top1=CORRECT | different flavors of ice cream are served together
+  query 03: rank= 1, target score=0.7581, top1=CORRECT | Mary Todd Lincoln appears in a nineteenth-century portrait
+  query 04: rank= 1, target score=0.6250, top1=CORRECT | pregnancy clothing is displayed inside a modern shop
+  query 05: rank= 1, target score=0.7787, top1=CORRECT | migratory birds are passing over a field covered with water
+  query 06: rank= 1, target score=0.6967, top1=CORRECT | two founders are photographed at their company headquarters
+  query 07: rank= 1, target score=0.6834, top1=CORRECT | an antique car is being presented before an auction
+  query 08: rank= 1, target score=0.7675, top1=CORRECT | a panda is taking a rest at a breeding center
+  query 09: rank= 1, target score=0.7693, top1=CORRECT | archers are shown in a drawing attributed to Michelangelo
+  query 10: rank= 1, target score=0.7402, top1=CORRECT | a conservator is examining and preserving artwork in a museum
+
+Results saved to: C:\Users\15135\Desktop\Python_\Python_Final_project\Python_Final_Project\experiment_results\text_robustness

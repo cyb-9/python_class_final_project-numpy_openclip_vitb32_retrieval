@@ -1,0 +1,5 @@
+﻿text_group,recall_at_1,recall_at_3,recall_at_5,mean_rank,median_rank,mean_target_score,mean_top1_top2_margin,recall_at_1_drop_from_original
+original,1.0,1.0,1.0,1.0,1.0,0.7821885287761688,0.16252506971359254,0.0
+short,1.0,1.0,1.0,1.0,1.0,0.7100256979465485,0.13243329524993896,0.0
+synonym,1.0,1.0,1.0,1.0,1.0,0.7293924987316132,0.1307697832584381,0.0
+sentence,1.0,1.0,1.0,1.0,1.0,0.7251511991024018,0.11406683921813965,0.0

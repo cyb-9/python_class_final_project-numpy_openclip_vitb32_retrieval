@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating-system files
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Optional local source data
+data.csv
+
+# Ad-hoc retrieval exports
+retrieval_output/

@@ -1,0 +1,46 @@
+[
+  {
+    "text_group": "original",
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mean_rank": 1.0,
+    "median_rank": 1.0,
+    "mean_target_score": 0.7821885287761688,
+    "mean_top1_top2_margin": 0.16252506971359254,
+    "recall_at_1_drop_from_original": 0.0
+  },
+  {
+    "text_group": "short",
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mean_rank": 1.0,
+    "median_rank": 1.0,
+    "mean_target_score": 0.7100256979465485,
+    "mean_top1_top2_margin": 0.13243329524993896,
+    "recall_at_1_drop_from_original": 0.0
+  },
+  {
+    "text_group": "synonym",
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mean_rank": 1.0,
+    "median_rank": 1.0,
+    "mean_target_score": 0.7293924987316132,
+    "mean_top1_top2_margin": 0.1307697832584381,
+    "recall_at_1_drop_from_original": 0.0
+  },
+  {
+    "text_group": "sentence",
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mean_rank": 1.0,
+    "median_rank": 1.0,
+    "mean_target_score": 0.7251511991024018,
+    "mean_top1_top2_margin": 0.11406683921813965,
+    "recall_at_1_drop_from_original": 0.0
+  }
+]
