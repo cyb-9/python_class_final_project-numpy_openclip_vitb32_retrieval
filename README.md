@@ -57,12 +57,12 @@
 
 ## 运行环境与依赖
 
-推荐使用 Python 3.10 或 3.11。依赖清单如下：
+项目运行环境要求 Python 3.10 或以上，推荐使用 Python 3.11。Python 解释器通过 Conda 或系统安装程序单独安装。依赖版本下限见 `requirements.txt`：
 
 ```text
-numpy
-Pillow
-matplotlib
+numpy>=2.2.6
+Pillow>=11.3.0
+matplotlib>=3.8
 ```
 
 NumPy 和 Pillow 用于模型推理及图片预处理，Matplotlib 用于生成实验图表。
@@ -75,10 +75,11 @@ conda activate numpy-openclip
 python -m pip install -r requirements.txt
 ```
 
-也可以直接安装依赖：
+已有 Python 环境时，确认解释器版本后安装同一份依赖清单：
 
 ```powershell
-python -m pip install numpy Pillow matplotlib
+python --version
+python -m pip install -r requirements.txt
 ```
 
 ## 必要数据与模型权重

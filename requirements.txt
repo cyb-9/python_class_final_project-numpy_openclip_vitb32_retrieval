@@ -1,3 +1,4 @@
-numpy
-Pillow
-matplotlib
+# Python >= 3.10. Install the interpreter separately before running pip.
+numpy>=2.2.6
+Pillow>=11.3.0
+matplotlib>=3.8
